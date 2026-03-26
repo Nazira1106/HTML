@@ -1,0 +1,28 @@
+body{
+    background-color:pink;
+}
+.headerclass{   
+    background-color:papayawhip;
+    height: 25px;
+    padding-top: 1px;
+    padding-bottom: 35px;
+    font-family: Arial;
+    font-size: 25px;
+}
+.headerclass ul{
+    display: flex;
+    justify-content: space-around;
+
+}
+.headerclass a{
+    text-decoration: none;
+    
+
+}
+.headerclass li{
+    display: inline-block;
+}
+
+.headerclass a:hover{
+    color: rgb(159, 11, 11);
+}
